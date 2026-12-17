@@ -31,7 +31,9 @@
 .dmap path{fill:rgba(110,150,216,.28);stroke:#8FB0E6;stroke-width:1.5;stroke-linejoin:round}
 
 .camp-cta{text-align:center;margin-top:3rem}
-.camp-cta p{font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:var(--gold-white);margin-bottom:1.1rem}
+.camp-cta p{font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:var(--gold-white)}
+.camp-cta .camp-cta-sub{font-family:'Source Serif 4',serif;font-weight:400;font-size:1.05rem;color:var(--text-soft);margin-top:.35rem}
+.camp-cta .btn{margin-top:1.25rem}
 
 @media(max-width:600px){
   .camp-page{padding:0 1rem 3rem}

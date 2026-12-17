@@ -27,7 +27,6 @@ function RaceCard({ c }) {
           <p className="race-margin">{c.winner.party}+{c.margin}</p>
           <p className="race-who">
             {c.winner.name} ({c.winner.party}) defeated {c.loser.name} ({c.loser.party})
-            <span> in {c.year}</span>
           </p>
         </div>
         {shape && (
@@ -54,13 +53,13 @@ export default function Campaigns() {
           <p>The seats we&rsquo;re fighting to win back.</p>
         </div>
 
-        <h2 className="camp-sec">Top Targets <span>Texas House</span></h2>
         <div className="race-list">
           {CAMPAIGNS.map((c) => <RaceCard key={c.id} c={c} />)}
         </div>
 
         <div className="camp-cta">
           <p>Want to help flip these seats back?</p>
+          <p className="camp-cta-sub">Or have seats you think we should add to the list?</p>
           <Link to="/#join" className="btn btn-gold">Join the Movement</Link>
         </div>
       </main>
