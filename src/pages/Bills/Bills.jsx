@@ -38,6 +38,12 @@ function BillCard({ b }) {
       <h2>{b.name}</h2>
       {b.fullName && b.fullName !== b.name && <p className="bill-full">{b.fullName}</p>}
       {b.summary && <p className="bill-sum">{b.summary}</p>}
+      {b.details && (
+        <details className="bill-more">
+          <summary>Details</summary>
+          {b.details.map((d) => <p key={d}>{d}</p>)}
+        </details>
+      )}
       <p className="bill-status">
         Status: <strong>{STAGES[b.stage]}</strong>
       </p>

@@ -3,7 +3,7 @@
 .bills-hero{padding:3.5rem 0 2.5rem;text-align:center}
 .bills-lbl{font-weight:700;font-size:.75rem;letter-spacing:4px;text-transform:uppercase;color:var(--text-soft);margin-bottom:.5rem}
 .bills-hero h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(2.4rem,7vw,4rem);line-height:1;color:var(--gold-white)}
-.bills-hero p:last-child{font-size:1.1rem;line-height:1.6;color:var(--text-soft);max-width:32rem;margin:1rem auto 0}
+.bills-hero p:last-child{font-size:1.1rem;line-height:1.6;color:var(--text-soft);margin:1rem auto 0}
 
 .bill-list{display:flex;flex-direction:column;gap:1.25rem}
 .bill{background:var(--bg-card);border:1px solid var(--gold-dim);padding:2.25rem 2.25rem 2rem}
@@ -12,6 +12,17 @@
 .bill h2{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.8rem,5vw,2.4rem);line-height:1.1;color:var(--gold-white)}
 .bill-full{font-size:1.1rem;font-style:italic;color:var(--gold);margin-top:.35rem}
 .bill-sum{font-size:1.05rem;line-height:1.65;color:var(--text-soft);margin-top:1rem}
+.bill-more{margin-top:1.25rem;border-top:1px solid var(--gold-rule);border-bottom:1px solid var(--gold-rule)}
+.bill-more summary{
+  list-style:none;cursor:pointer;padding:.8rem 0;
+  font-weight:700;font-size:.95rem;letter-spacing:1px;color:var(--gold-hot);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.bill-more summary::-webkit-details-marker{display:none}
+.bill-more summary::after{content:'+';font-size:1.3rem;font-weight:400;line-height:1;color:var(--gold)}
+.bill-more[open] summary::after{content:'\2212'}
+.bill-more summary:focus-visible{outline:2px solid var(--gold-hot);outline-offset:2px}
+.bill-more p{font-size:1.02rem;line-height:1.7;color:var(--text-soft);padding-bottom:1rem}
 .bill-status{margin-top:1.5rem;font-size:1rem;color:var(--text-soft)}
 .bill-status strong{color:var(--gold-hot)}
 
