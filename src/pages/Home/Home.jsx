@@ -40,10 +40,10 @@ export default function Home() {
       <section className="sec" id="mission">
         <div className="sec-in">
           <p className="sec-lbl">Mission</p>
-          <p className="bt">
-            Most America First policies die in the drafting room. We&rsquo;re
-            here to make them law.
-          </p>
+          <h2 className="sec-h">
+            Most America First policies die in the drafting room.{' '}
+            <span className="hl">We&rsquo;re here to make them law.</span>
+          </h2>
           <ol className="process">
             <li>
               <span className="process-n">1</span>
