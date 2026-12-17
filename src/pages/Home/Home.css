@@ -47,29 +47,26 @@
 .sec-h{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.8rem,5vw,2.75rem);color:var(--gold-white);line-height:1.1;margin-bottom:1.25rem}
 .bt{font-size:1.1rem;line-height:1.75;color:var(--text-soft);margin-bottom:1rem}
 .bt:last-of-type{margin-bottom:1.75rem}
-.process{list-style:none;margin:2.5rem 0}
+.process{list-style:none;display:flex;flex-direction:column;gap:1.25rem;margin:2.5rem 0}
 .step{
-  position:relative;padding:0 0 2.75rem 4rem;
+  position:relative;overflow:hidden;
+  background:var(--bg-card);border:1px solid var(--gold-rule);padding:2rem;
   opacity:0;transform:translateY(24px);
-  transition:opacity .6s ease,transform .6s ease;
+  transition:opacity .6s ease,transform .6s ease,border-color .3s;
 }
 .step.in{opacity:1;transform:none}
-.step:last-child{padding-bottom:0}
-.step:not(:last-child)::before{
-  content:'';position:absolute;left:1.2rem;top:2.6rem;bottom:.2rem;
-  width:2px;background:var(--gold-dim);
-}
+.step:hover{border-color:rgba(212,173,82,.3)}
 .step-n{
-  position:absolute;left:0;top:0;
-  width:2.4rem;height:2.4rem;border:2px solid var(--gold-dim);border-radius:50%;
-  display:flex;align-items:center;justify-content:center;
-  font-family:'Playfair Display',serif;font-weight:900;font-size:1rem;color:var(--gold-hot);
+  position:absolute;top:.5rem;right:1rem;
+  font-family:'Playfair Display',serif;font-weight:900;font-size:3rem;line-height:1;
+  color:rgba(212,173,82,.1);
 }
-.step h3{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.6rem,4.5vw,2.2rem);line-height:1.1;color:var(--gold-white);margin-bottom:.4rem}
+.step h3{position:relative;font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:var(--gold-white);margin-bottom:.5rem}
+.step:last-child{border-color:var(--gold-dim)}
 .step:last-child h3{color:var(--gold-hot)}
-.step:last-child .step-n{background:var(--gold);border-color:var(--gold);color:var(--bg)}
-.step p{font-size:1.1rem;line-height:1.6;color:var(--text-soft);max-width:30rem}
+.step p{position:relative;font-size:1.05rem;line-height:1.65;color:var(--text-soft)}
 @media(prefers-reduced-motion:reduce){.step{opacity:1;transform:none;transition:none}}
+@media(max-width:480px){.step{padding:1.5rem 1.25rem}}
 .text-link{font-weight:700;color:var(--gold-hot);text-decoration:none;border-bottom:1px solid var(--gold-dim)}
 .text-link:hover{border-color:var(--gold-hot)}
 

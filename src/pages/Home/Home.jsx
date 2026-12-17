@@ -31,7 +31,7 @@ function Process() {
     <ol className="process" ref={ref}>
       {STEPS.map((s, i) => (
         <li key={s.name} className="step">
-          <span className="step-n">{i + 1}</span>
+          <span className="step-n">{String(i + 1).padStart(2, '0')}</span>
           <h3>{s.name}</h3>
           <p>{s.text}</p>
         </li>
