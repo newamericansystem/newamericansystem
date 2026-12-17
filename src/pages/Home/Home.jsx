@@ -6,7 +6,7 @@ import './Home.css';
 const STEPS = [
   {
     name: 'Policy',
-    link: { label: 'Read our policies', href: '#' }, // TODO: policies URL
+    link: { label: 'Read our policies', href: '/policies' },
     text: 'We collaborate with industry experts, economists, and legal talent to draft America First policy on immigration, crime, trade, manufacturing, and housing.',
   },
   {
