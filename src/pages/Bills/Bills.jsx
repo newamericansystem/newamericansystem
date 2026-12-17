@@ -27,12 +27,15 @@ function Tracker({ stage }) {
 }
 
 function BillCard({ b }) {
-  const meta = [b.number, b.where, b.area].filter(Boolean);
+  const tags = [b.area, b.number].filter(Boolean);
   return (
     <article className="bill">
-      {meta.length > 0 && (
+      {(tags.length > 0 || b.where) && (
         <div className="bill-top">
-          {meta.map((m) => <span key={m}>{m}</span>)}
+          <div className="bill-tags">
+            {tags.map((m) => <span key={m}>{m}</span>)}
+          </div>
+          {b.where && <p className="bill-where">{b.where}</p>}
         </div>
       )}
       <h2>{b.name}</h2>

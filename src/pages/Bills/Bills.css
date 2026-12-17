@@ -7,8 +7,10 @@
 
 .bill-list{display:flex;flex-direction:column;gap:1.25rem}
 .bill{background:var(--bg-card);border:1px solid var(--gold-dim);padding:2.25rem 2.25rem 2rem}
-.bill-top{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
-.bill-top span{padding:.2rem .6rem;border:1px solid var(--gold-rule);font-size:.85rem;color:var(--text-soft)}
+.bill-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem 1rem;margin-bottom:.9rem}
+.bill-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.bill-where{font-style:italic;font-size:1rem;color:var(--gold);text-align:right}
+.bill-tags span{padding:.2rem .6rem;border:1px solid var(--gold-rule);font-size:.85rem;color:var(--text-soft)}
 .bill h2{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.8rem,5vw,2.4rem);line-height:1.1;color:var(--gold-white)}
 .bill-full{font-size:1.1rem;font-style:italic;color:var(--gold);margin-top:.35rem}
 .bill-sum{font-size:1.05rem;line-height:1.65;color:var(--text-soft);margin-top:1rem}
