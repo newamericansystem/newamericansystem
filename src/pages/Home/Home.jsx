@@ -103,8 +103,8 @@ export default function Home() {
       <section className="hero">
         <h2>Our Future Is Worth <em>Fighting For</em></h2>
         <p>
-          New American System is a 501(c)(4) advocacy group organizing voters
-          to hold Congress to the America First agenda.
+          We&rsquo;re not a think tank. We&rsquo;re a <em>do-tank</em>, and we
+          are building the coalition to save America.
         </p>
         <a href="#join" className="btn btn-gold">Join Us</a>
       </section>
