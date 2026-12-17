@@ -81,16 +81,9 @@
 
 /* ===== SIGNUP ===== */
 #join{border-bottom:none}
-.signup{max-width:440px;margin:0 auto;text-align:center;background:var(--bg-card);border:1px solid var(--gold-rule);padding:2.25rem 2rem}
+.signup{max-width:520px;margin:0 auto;text-align:center;background:var(--bg-card);border:1px solid var(--gold-rule);padding:2.5rem 2rem}
 .signup h2{font-family:'Playfair Display',serif;font-weight:900;font-size:2rem;color:var(--gold-white);margin-bottom:.4rem}
-.signup>p{font-size:1rem;color:var(--text-soft);margin-bottom:1.25rem}
-.sf{display:flex;flex-direction:column;gap:.6rem}
-.sf input{background:transparent;border:1px solid var(--gold-dim);padding:.75rem .9rem;font-family:inherit;font-size:1rem;color:var(--gold-white);outline:none}
-.sf input::placeholder{color:var(--text-soft)}
-.sf input:focus{border-color:var(--gold-hot)}
-.sf button{background:var(--gold);color:var(--bg);font-family:'Playfair Display',serif;font-weight:900;font-size:.95rem;letter-spacing:2px;text-transform:uppercase;padding:.8rem;border:none;cursor:pointer}
-.sf button:hover{background:var(--gold-hot)}
-.signup .sf-done{color:var(--gold-hot);font-size:1.1rem;margin:0}
+.signup>p{font-size:1.05rem;line-height:1.6;color:var(--text-soft);margin-bottom:1.5rem}
 
 @media(max-width:480px){
   .masthead{padding:2rem 1rem 0}

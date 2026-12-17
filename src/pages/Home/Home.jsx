@@ -77,18 +77,6 @@ function Process() {
 }
 
 export default function Home() {
-  const [firstName, setFirstName] = useState('');
-  const [email, setEmail] = useState('');
-  const [sent, setSent] = useState(false);
-
-  function handleSignup(e) {
-    e.preventDefault();
-    if (!firstName.trim() || !email.trim()) return;
-    setSent(true);
-    setFirstName('');
-    setEmail('');
-  }
-
   return (
     <>
       <header className="masthead">
@@ -138,31 +126,13 @@ export default function Home() {
 
       <section className="sec" id="join">
         <div className="signup">
-          <h2>Get Updates</h2>
-          <p>Index scores, policy work, and events. No spam.</p>
-          {sent ? (
-            <p className="sf-done">Thanks, you&rsquo;re on the list.</p>
-          ) : (
-            <form className="sf" onSubmit={handleSignup}>
-              <input
-                type="text"
-                placeholder="First name"
-                aria-label="First name"
-                value={firstName}
-                onChange={(e) => setFirstName(e.target.value)}
-                required
-              />
-              <input
-                type="email"
-                placeholder="Email address"
-                aria-label="Email address"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                required
-              />
-              <button type="submit">Sign Up</button>
-            </form>
-          )}
+          <h2>Join the Movement</h2>
+          <p>
+            Get updates on our policy work, the races we&rsquo;ve weighed in on,
+            and the fights we&rsquo;re in across the country.
+          </p>
+          {/* TODO: point this at the signup page */}
+          <a href="#" className="btn btn-gold">Sign Up</a>
         </div>
       </section>
 
