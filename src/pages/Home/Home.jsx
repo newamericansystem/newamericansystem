@@ -46,10 +46,23 @@ export default function Home() {
             putting off the problems working families face. We think that
             changes only when voters are organized enough to make it change.
           </p>
-          <p className="bt">
-            So we track how members of Congress vote, organize at the district
-            level, and work with industry experts on policy that can actually pass.
-          </p>
+          <ol className="process">
+            <li>
+              <span className="process-n">1</span>
+              <h3>Policy Proposal</h3>
+              <p>We work with industry experts to draft realistic policy.</p>
+            </li>
+            <li>
+              <span className="process-n">2</span>
+              <h3>Bill</h3>
+              <p>We bring it to members of Congress to introduce as legislation.</p>
+            </li>
+            <li>
+              <span className="process-n">3</span>
+              <h3>Law</h3>
+              <p>We organize voters in their districts to push it to a vote.</p>
+            </li>
+          </ol>
           <Link to="/mission" className="text-link">How we work &rarr;</Link>
         </div>
       </section>
