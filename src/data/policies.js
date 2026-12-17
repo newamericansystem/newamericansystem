@@ -42,15 +42,14 @@ const POLICIES = [
     ],
   },
   {
-    id: 'manufacturing',
-    name: 'Manufacturing',
-    stance: 'Bring production, and the jobs that come with it, back to America.',
+    id: 'industry',
+    name: 'Industry',
+    stance: 'Rebuild American industry and energy, and bring the jobs back home.',
     planks: [
-      { title: 'Buy American', text: 'Government agencies buy American-made goods whenever a domestic supplier can fill the order.' },
-      { title: 'Reshoring incentives', text: 'Tax credits for companies that move production of critical goods back to the U.S.' },
-      { title: 'Permitting reform', text: 'Cut the time it takes to approve a new factory from years to months.' },
+      { title: 'Nuclear energy reform', text: 'Reform nuclear permitting and invest in government commissioning of dozens of new reactors.' },
+      { title: 'Reshoring incentives', text: 'Incentives for manufacturers that bring production back to the United States.' },
+      { title: 'Partnership program', text: 'Partner with the top universities and programs across the nation to use AI to accelerate American industrial and energy dominance.' },
     ],
-    draft: true,
   },
   {
     id: 'housing',
@@ -59,7 +58,7 @@ const POLICIES = [
     planks: [
       { title: 'Starter home zoning', text: 'Allow smaller homes on smaller lots by right, so builders can make homes people can afford.' },
       { title: 'Families before Wall Street', text: 'Limit large institutional investors from buying up single-family homes.' },
-      { title: 'Property tax relief', text: 'Lower property taxes so families aren\u2019t taxed out of homes they already own.' },
+      { title: 'Single-stair reform', text: 'Most U.S. building codes require two stairways in any apartment building over three stories. Allowing one stairway in buildings up to six stories, with sprinklers and other modern fire protections, lets builders put apartments on small lots and cuts construction costs, as Canada and much of Europe already do.' },
     ],
     draft: true,
   },
