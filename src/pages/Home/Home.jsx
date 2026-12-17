@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import Footer from '../../components/Footer';
 import './Home.css';
 
@@ -16,7 +16,7 @@ const STEPS = [
   },
   {
     name: 'Action',
-    link: { label: 'View our campaigns', href: '#' }, // TODO: campaigns URL
+    link: { label: 'View our campaigns', href: '/campaigns' },
     text: 'We organize voters in the competitive districts that decide the vote: hosting events, making calls, knocking doors, testifying at hearings, producing content, and getting America First candidates and legislation across the finish line.',
   },
 ];
@@ -82,6 +82,10 @@ function Process() {
 }
 
 export default function Home() {
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash]);
   return (
     <>
       <header className="masthead">
