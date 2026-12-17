@@ -19,26 +19,16 @@
 .race-tag{padding:.2rem .6rem;background:var(--gold);color:var(--bg);font-weight:700;font-size:.8rem;letter-spacing:1px;text-transform:uppercase}
 .race-chamber{font-style:italic;color:var(--gold)}
 
-.race-head{display:flex;align-items:flex-start;gap:1.1rem}
-.race-rank{font-family:'Playfair Display',serif;font-weight:900;font-size:2.6rem;line-height:.9;color:rgba(212,173,82,.3)}
+.race-body{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.race-text{min-width:0}
 .race h2{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.05;color:var(--gold-white)}
-.race-area{margin-top:.35rem;font-size:1rem;line-height:1.5;color:var(--text-soft)}
-
-.race-result{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--gold-rule)}
-.race-lbl{font-weight:700;font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft)}
-.race-sum{margin-top:.35rem;font-size:1.05rem;line-height:1.6;color:var(--gold-white)}
-
-.res{margin-top:.9rem}
-.res-bar{display:flex;height:12px;gap:2px}
-.res-d{background:#4F7CC4}
-.res-r{background:#D4553F}
-.res-key{display:flex;justify-content:space-between;gap:.75rem;margin-top:.5rem;font-size:.9rem;color:var(--text-soft)}
-.res-key b{color:var(--gold-white);font-weight:600}
-.res-margin{color:var(--text-dim)}
-
-.race-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--gold-rule)}
-.race-facts dt{font-weight:700;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-soft)}
-.race-facts dd{margin-top:.25rem;font-size:1rem;color:var(--gold-white)}
+.race-area{margin-top:.25rem;font-size:1rem;color:var(--text-soft)}
+.race-margin{margin-top:1.1rem;font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(2.4rem,8vw,3.2rem);line-height:1;color:#6E96D8}
+.race-who{margin-top:.45rem;font-size:1.05rem;line-height:1.5;color:var(--gold-white)}
+.race-who span{color:var(--text-soft)}
+.race-map{flex:none;width:160px;height:160px;display:flex;align-items:center;justify-content:center}
+.dmap{width:100%;height:100%}
+.dmap path{fill:rgba(110,150,216,.22);stroke:#8FB0E6;stroke-width:1.5;stroke-linejoin:round}
 
 .camp-cta{text-align:center;margin-top:3rem}
 .camp-cta p{font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:var(--gold-white);margin-bottom:1.1rem}
@@ -46,8 +36,5 @@
 @media(max-width:600px){
   .camp-page{padding:0 1rem 3rem}
   .race{padding:1.5rem 1.25rem}
-  .race-rank{font-size:2rem}
-  .res-key{flex-wrap:wrap}
-  .res-margin{order:3;width:100%;text-align:center}
-  .race-facts{grid-template-columns:minmax(0,1fr)}
+  .race-map{width:110px;height:110px}
 }
