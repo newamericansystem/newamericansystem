@@ -15,11 +15,10 @@ const POLICIES = [
     name: 'Immigration',
     stance: 'Secure the border, enforce the law, and protect American workers and wages.',
     planks: [
-      { title: 'Mandatory E-Verify', text: 'Require employers, starting with state contractors, to verify that new hires can legally work.' },
-      { title: 'Border enforcement', text: 'Fund state border security and cooperation with federal immigration enforcement.' },
-      { title: 'No benefits for illegal entry', text: 'End taxpayer-funded benefits and in-state tuition for people in the country illegally.' },
+      { title: 'Immigration moratorium', text: 'Pause immigration until the system is fixed and American workers come first.' },
+      { title: 'Border enforcement', text: 'Codify Trump-era border security policies into law, so no future president can waive border enforcement on their own.' },
+      { title: 'End benefits for illegal entry', text: 'End all taxpayer-funded benefits for people in the country illegally.' },
     ],
-    draft: true,
   },
   {
     id: 'crime',
