@@ -40,11 +40,9 @@ export default function Home() {
       <section className="sec" id="mission">
         <div className="sec-in">
           <p className="sec-lbl">Mission</p>
-          <h2 className="sec-h">Done Waiting on Washington</h2>
           <p className="bt">
-            Wages have stalled, industries have left, and Congress keeps
-            putting off the problems working families face. We think that
-            changes only when voters are organized enough to make it change.
+            Most America First policies die in the drafting room. We&rsquo;re
+            here to make them law.
           </p>
           <ol className="process">
             <li>
