@@ -15,7 +15,7 @@ const POLICIES = [
     name: 'Immigration',
     stance: 'Secure the border, enforce the law, and protect American workers and wages.',
     planks: [
-      { title: 'Immigration moratorium', text: 'Pause immigration until the system is fixed and American workers come first.' },
+      { title: 'Immigration moratorium', text: 'Pause immigration completely until illegal entry is stopped, denaturalization for fraud is enforced, and visa reform is in place, so American workers come first. End the H-1B, OPT, L-1, EB-5 investor, and Diversity Lottery visa programs.' },
       { title: 'Border enforcement', text: 'Codify Trump-era border security policies into law, so no future president can waive border enforcement on their own.' },
       { title: 'End benefits for illegal entry', text: 'End all taxpayer-funded benefits for people in the country illegally.' },
     ],
@@ -25,12 +25,11 @@ const POLICIES = [
     name: 'Crime',
     stance: 'Keep violent offenders off the streets and close the loopholes that let them walk.',
     planks: [
-      { title: 'Close sentencing loopholes', text: 'Make sure killings during vehicle burglaries and thefts carry the full weight of the law.' },
-      { title: 'Repeat violent offenders', text: 'Tougher sentences and limits on pretrial release for people with prior violent convictions.' },
-      { title: 'Prosecutor accountability', text: 'Hold district attorneys accountable when they refuse to prosecute whole categories of crime.' },
+      { title: 'Keep career criminals behind bars', text: 'Higher mandatory minimum sentences for repeat offenders, so the same few people can\u2019t keep cycling back onto the streets.' },
+      { title: 'Three strikes', text: 'A third violent felony means life in prison, and tougher penalties for every violent crime.' },
+      { title: 'Mens rea and insanity reform', text: 'For violent crimes, prosecutors shouldn\u2019t have to prove exactly what an offender was thinking when the act itself shows intent. And \u201cnot guilty by reason of insanity\u201d should become \u201cguilty but mentally ill\u201d: convicted, sentenced, and treated behind bars.' },
     ],
     bill: { label: 'See the Jamie White Act', to: '/bills' },
-    draft: true,
   },
   {
     id: 'trade',
