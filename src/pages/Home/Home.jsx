@@ -104,7 +104,7 @@ export default function Home() {
           We&rsquo;re not a think tank, we&rsquo;re a <strong><em>do-tank</em></strong>, building
           the coalition to save America.
         </p>
-        <a href="#join" className="btn btn-gold">Join Us</a>
+        <a href="https://americafirstindex.us" target="_blank" rel="noreferrer" className="btn btn-gold">Join Us</a>
       </section>
 
       <section className="sec" id="mission">
@@ -140,8 +140,7 @@ export default function Home() {
             Get updates on our policy work, the races we&rsquo;ve weighed in on,
             and the fights we&rsquo;re in across the country.
           </p>
-          {/* TODO: point this at the signup page */}
-          <a href="#" className="btn btn-gold">Sign Up</a>
+          <a href="https://americafirstindex.us" target="_blank" rel="noreferrer" className="btn btn-gold">Sign Up</a>
         </div>
       </section>
 
