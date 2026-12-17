@@ -41,26 +41,16 @@ export default function Home() {
         <div className="sec-in">
           <p className="sec-lbl">Mission</p>
           <h2 className="sec-h">
-            Most America First policies die in the drafting room.{' '}
-            <span className="hl">We make them law.</span>
+            Most America First policies never become law.{' '}
+            <span className="hl">We change that.</span>
           </h2>
-          <ol className="process">
-            <li>
-              <span className="process-n">1</span>
-              <h3>Policy Proposal</h3>
-              <p>Drafted with industry experts.</p>
-            </li>
-            <li>
-              <span className="process-n">2</span>
-              <h3>Bill</h3>
-              <p>Introduced by allies in Congress.</p>
-            </li>
-            <li>
-              <span className="process-n">3</span>
-              <h3>Law</h3>
-              <p>Passed with pressure from voters.</p>
-            </li>
-          </ol>
+          <p className="process">
+            <span>Proposal</span>
+            <span className="arrow" aria-hidden="true">&rarr;</span>
+            <span>Bill</span>
+            <span className="arrow" aria-hidden="true">&rarr;</span>
+            <span className="end">Law</span>
+          </p>
           <Link to="/mission" className="text-link">How we work &rarr;</Link>
         </div>
       </section>
