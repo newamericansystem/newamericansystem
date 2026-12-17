@@ -40,7 +40,7 @@ export default function Policies() {
         <div className="pol-hero">
           <p className="pol-lbl">Policy</p>
           <h1>Our Policies</h1>
-          <p>What we&rsquo;re fighting for, issue by issue.</p>
+          <p>What we&rsquo;re fighting for, on all the issues.</p>
         </div>
 
         {hasDrafts && (

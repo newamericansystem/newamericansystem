@@ -46,9 +46,9 @@ const POLICIES = [
     name: 'Industry',
     stance: 'Rebuild American industry and energy, and bring the jobs back home.',
     planks: [
-      { title: 'Nuclear energy reform', text: 'Reform nuclear permitting and invest in government commissioning of dozens of new reactors.' },
-      { title: 'Reshoring incentives', text: 'Incentives for manufacturers that bring production back to the United States.' },
-      { title: 'Partnership program', text: 'Partner with the top universities and programs across the nation to use AI to accelerate American industrial and energy dominance.' },
+      { title: 'Nuclear energy reform', text: 'Reform nuclear permitting and commission dozens of new reactors.' },
+      { title: 'Reshoring incentives', text: 'Tax incentives for manufacturers that bring production back to the United States.' },
+      { title: 'Frontier AI partnership program', text: 'Partner with the top universities and programs across the nation to use AI to accelerate American industrial and energy dominance.' },
     ],
   },
   {
@@ -60,7 +60,6 @@ const POLICIES = [
       { title: 'Families before Wall Street', text: 'Limit large institutional investors from buying up single-family homes.' },
       { title: 'Single-stair reform', text: 'Most U.S. building codes require two stairways in any apartment building over three stories. Allowing one stairway in buildings up to six stories, with sprinklers and other modern fire protections, lets builders put apartments on small lots and cuts construction costs, as Canada and much of Europe already do.' },
     ],
-    draft: true,
   },
 ];
 
