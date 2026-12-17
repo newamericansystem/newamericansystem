@@ -1,7 +1,44 @@
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Footer from '../../components/Footer';
 import './Home.css';
+
+const STEPS = [
+  { name: 'Proposal', text: 'We work with industry experts to draft policy that is realistic and ready to file.' },
+  { name: 'Bill', text: 'We get it into the hands of members of Congress who will introduce it.' },
+  { name: 'Law', text: 'We organize voters in their districts until it passes.' },
+];
+
+function Process() {
+  const ref = useRef(null);
+  useEffect(() => {
+    const items = ref.current?.querySelectorAll('.step') ?? [];
+    if (!('IntersectionObserver' in window)) {
+      items.forEach((el) => el.classList.add('in'));
+      return;
+    }
+    const obs = new IntersectionObserver(
+      (entries) => entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
+      }),
+      { threshold: 0.4, rootMargin: '0px 0px -10% 0px' }
+    );
+    items.forEach((el) => obs.observe(el));
+    return () => obs.disconnect();
+  }, []);
+
+  return (
+    <ol className="process" ref={ref}>
+      {STEPS.map((s, i) => (
+        <li key={s.name} className="step">
+          <span className="step-n">{i + 1}</span>
+          <h3>{s.name}</h3>
+          <p>{s.text}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
 
 export default function Home() {
   const [firstName, setFirstName] = useState('');
@@ -44,13 +81,7 @@ export default function Home() {
             Most America First policies never become law.{' '}
             <span className="hl">We change that.</span>
           </h2>
-          <p className="process">
-            <span>Proposal</span>
-            <span className="arrow" aria-hidden="true">&rarr;</span>
-            <span>Bill</span>
-            <span className="arrow" aria-hidden="true">&rarr;</span>
-            <span className="end">Law</span>
-          </p>
+          <Process />
           <Link to="/mission" className="text-link">How we work &rarr;</Link>
         </div>
       </section>
