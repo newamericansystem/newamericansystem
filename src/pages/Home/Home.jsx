@@ -1,5 +1,4 @@
 import { useState, useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
 import Footer from '../../components/Footer';
 import './Home.css';
 
@@ -35,20 +34,24 @@ function Process() {
       const items = ref.current?.querySelectorAll('.step');
       if (!items) return;
       const vh = window.innerHeight;
-      let hit = -1;
+      // Light the box nearest the middle of the screen, once it's well in view.
+      let hit = -1, best = Infinity;
       items.forEach((el, i) => {
         const r = el.getBoundingClientRect();
-        if (r.top < vh * 0.55 && r.bottom > vh * 0.45) hit = i;
+        const d = Math.abs(r.top + r.height / 2 - vh / 2);
+        if (r.top < vh * 0.7 && r.bottom > vh * 0.3 && d < best) { best = d; hit = i; }
       });
       setActive(hit);
       if (hit !== -1) setSeen((s) => Math.max(s, hit));
     }
     function onScroll() { if (!frame) frame = requestAnimationFrame(update); }
+    document.addEventListener('scroll', onScroll, { passive: true, capture: true });
     update();
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     return () => {
       window.removeEventListener('scroll', onScroll);
+      document.removeEventListener('scroll', onScroll, { capture: true });
       window.removeEventListener('resize', onScroll);
       cancelAnimationFrame(frame);
     };
@@ -115,11 +118,10 @@ export default function Home() {
             <span className="hl">We change that.</span>
           </h2>
           <Process />
-          <Link to="/mission" className="text-link">How we work &rarr;</Link>
         </div>
       </section>
 
-      <section className="sec" id="index">
+      <section className="sec sec-center" id="index">
         <div className="sec-in">
           <p className="sec-lbl">Accountability</p>
           <h2 className="sec-h">The America First Index</h2>

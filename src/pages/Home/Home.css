@@ -47,13 +47,15 @@
 .sec-lbl{font-weight:700;font-size:.75rem;letter-spacing:4px;text-transform:uppercase;color:var(--text-soft);margin-bottom:.5rem}
 .sec-h{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.8rem,5vw,2.75rem);color:var(--gold-white);line-height:1.1;margin-bottom:1.25rem}
 .bt{font-size:1.1rem;line-height:1.75;color:var(--text-soft);margin-bottom:1rem}
+.sec-center{text-align:center}
+.sec-center .bt{margin-left:auto;margin-right:auto;max-width:36rem}
 .bt:last-of-type{margin-bottom:1.75rem}
 .process{list-style:none;display:flex;flex-direction:column;gap:2.5rem;margin:2.5rem 0}
 .step{
   position:relative;overflow:hidden;
   background:var(--bg-card);border:1px solid var(--gold-rule);padding:2rem;
   opacity:.5;transform:translateY(16px);
-  transition:opacity .35s ease,transform .6s ease,border-color .35s ease,box-shadow .35s ease,background .35s ease;
+  transition:opacity .15s ease-out,transform .5s ease,border-color .15s ease-out,box-shadow .15s ease-out,background .15s ease-out;
 }
 .step.in{transform:none}
 .step.lit{
@@ -64,10 +66,10 @@
 .step-n{
   position:absolute;top:.5rem;right:1rem;
   font-family:'Playfair Display',serif;font-weight:900;font-size:3rem;line-height:1;
-  color:rgba(212,173,82,.1);transition:color .35s ease;
+  color:rgba(212,173,82,.1);transition:color .15s ease-out;
 }
 .step.lit .step-n{color:rgba(212,173,82,.35)}
-.step h3{position:relative;font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:var(--gold-white);margin-bottom:.5rem;transition:color .35s ease}
+.step h3{position:relative;font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:var(--gold-white);margin-bottom:.5rem;transition:color .15s ease-out}
 .step.lit h3{color:var(--gold-hot)}
 .step p{position:relative;font-size:1.05rem;line-height:1.65;color:var(--text-soft);max-width:36rem}
 .step-link{position:relative;display:inline-block;margin-top:1rem;font-weight:700;font-size:.95rem;color:var(--gold-hot);text-decoration:none;border-bottom:1px solid var(--gold-dim)}
