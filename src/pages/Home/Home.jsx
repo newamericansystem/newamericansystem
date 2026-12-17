@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import Footer from '../../components/Footer';
 import './Home.css';
 
@@ -10,7 +11,7 @@ const STEPS = [
   },
   {
     name: 'Legislation',
-    link: { label: 'Track active bills', href: '#' }, // TODO: bills URL
+    link: { label: 'Track active bills', href: '/bills' },
     text: 'We partner with elected officials to bring those America First bills to Congress and State Legislatures across the country, and provide expert evidence and legal policy recommendations to guide legislation through committees to the floor.',
   },
   {
@@ -69,7 +70,11 @@ function Process() {
           <span className="step-n">{String(i + 1).padStart(2, '0')}</span>
           <h3>{s.name}</h3>
           <p>{s.text}</p>
-          <a className="step-link" href={s.link.href}>{s.link.label} &rarr;</a>
+          {s.link.href.startsWith('/') ? (
+            <Link className="step-link" to={s.link.href}>{s.link.label} &rarr;</Link>
+          ) : (
+            <a className="step-link" href={s.link.href}>{s.link.label} &rarr;</a>
+          )}
         </li>
       ))}
     </ol>
