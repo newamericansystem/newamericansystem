@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import PhaseTracker from '../../components/PhaseTracker';
 import BILLS, { STAGES } from '../../data/bills';
 import './Bills.css';
 
@@ -9,21 +10,6 @@ function formatDate(iso) {
   return new Date(y, m - 1, d).toLocaleDateString('en-US', {
     month: 'short', day: 'numeric', year: 'numeric',
   });
-}
-
-function Tracker({ stage }) {
-  return (
-    <div className="trk" aria-label={`Status: ${STAGES[stage]}`}>
-      <ol className="trk-steps" style={{ '--n': STAGES.length }}>
-        {STAGES.map((s, i) => (
-          <li key={s} className={i < stage ? 'done' : i === stage ? 'now' : ''}>
-            <span className="trk-dot" />
-            <span className="trk-name">{s}</span>
-          </li>
-        ))}
-      </ol>
-    </div>
-  );
 }
 
 function BillCard({ b }) {
@@ -50,7 +36,7 @@ function BillCard({ b }) {
       <p className="bill-status">
         Status: <strong>{STAGES[b.stage]}</strong>
       </p>
-      <Tracker stage={b.stage} />
+      <PhaseTracker steps={STAGES} current={b.stage} />
       {(b.lastAction || b.url) && (
         <div className="bill-foot">
           {b.lastAction && (

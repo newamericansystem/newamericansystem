@@ -30,6 +30,10 @@
 .dmap{width:100%;height:100%}
 .dmap path{fill:rgba(110,150,216,.28);stroke:#8FB0E6;stroke-width:1.5;stroke-linejoin:round}
 
+.race-phase{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--gold-rule)}
+.race-phase-now{font-size:1rem;color:var(--text-soft)}
+.race-phase-now strong{color:var(--gold-hot)}
+
 .camp-cta{text-align:center;margin-top:3rem}
 .camp-cta p{font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:var(--gold-white)}
 .camp-cta .camp-cta-sub{font-family:'Source Serif 4',serif;font-weight:400;font-size:1.05rem;color:var(--text-soft);margin-top:.35rem}

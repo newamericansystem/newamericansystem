@@ -10,6 +10,15 @@
 //   loser     { name, party }
 //   margin    winner's margin in points, e.g. 1.7  (shown as D+1.7)
 //   year      year of that election
+//   phase     index into PHASES below: where our campaign for this seat stands
+
+export const PHASES = [
+  'Target Selected',
+  'Initiating Deployment',
+  'Organizing',
+  'Get Out the Vote',
+  'Election Day',
+];
 
 const CAMPAIGNS = [
   {
@@ -21,6 +30,7 @@ const CAMPAIGNS = [
     loser: { name: 'Candy Noble', party: 'R' },
     margin: 1.7,
     year: 2026,
+    phase: 1,
   },
   {
     id: 'tx-hd-112',
@@ -31,6 +41,7 @@ const CAMPAIGNS = [
     loser: { name: 'Angie Chen Button', party: 'R' },
     margin: 7.2,
     year: 2026,
+    phase: 1,
   },
 ];
 

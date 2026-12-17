@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import DistrictMap from '../../components/DistrictMap';
-import CAMPAIGNS from '../../data/campaigns';
+import PhaseTracker from '../../components/PhaseTracker';
+import CAMPAIGNS, { PHASES } from '../../data/campaigns';
 import './Campaigns.css';
 
 // District outlines: src/data/districts/<campaign id>.json
@@ -34,6 +35,12 @@ function RaceCard({ c }) {
             <DistrictMap geo={shape} label={c.district} />
           </div>
         )}
+      </div>
+      <div className="race-phase">
+        <p className="race-phase-now">
+          Phase: <strong>{PHASES[c.phase]}</strong>
+        </p>
+        <PhaseTracker steps={PHASES} current={c.phase} label="Campaign phase" />
       </div>
     </article>
   );
