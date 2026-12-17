@@ -36,11 +36,10 @@ const POLICIES = [
     name: 'Trade',
     stance: 'Trade that is fair to American workers, not just cheap for importers.',
     planks: [
-      { title: 'Reciprocal tariffs', text: 'Match the tariffs and barriers other countries put on American goods.' },
+      { title: 'National investment to protect critical supply chains', text: 'Limit dependence on foreign rivals for medicine, chips, and defense materials by investing in American companies and innovation.' },
+      { title: 'Tariff reform', text: 'Congress must reform flat tariffs and introduce a new tariff regime that accounts for trade imbalances while preserving cost reductions, prioritizing the protection of key national security industries.' },
       { title: 'Stop dumping', text: 'Faster enforcement against countries that dump subsidized goods into U.S. markets.' },
-      { title: 'Protect critical supply chains', text: 'Limit dependence on foreign rivals for medicine, chips, and defense materials.' },
     ],
-    draft: true,
   },
   {
     id: 'manufacturing',
