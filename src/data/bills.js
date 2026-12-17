@@ -28,6 +28,7 @@ const BILLS = [
     id: 'jamie-white',
     name: 'Jamie White Act',
     fullName: 'Jamie White Criminal Justice Reform Act',
+    where: 'Texas House',
     area: 'Crime',
     stage: 1,
     details: [
