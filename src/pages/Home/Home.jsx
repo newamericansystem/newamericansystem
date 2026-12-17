@@ -4,33 +4,64 @@ import Footer from '../../components/Footer';
 import './Home.css';
 
 const STEPS = [
-  { name: 'Proposal', text: 'We work with industry experts to draft policy that is realistic and ready to file.' },
-  { name: 'Bill', text: 'We get it into the hands of members of Congress who will introduce it.' },
-  { name: 'Law', text: 'We organize voters in their districts until it passes.' },
+  {
+    name: 'Proposal',
+    text: 'We work with industry experts, economists, and legal drafters to turn America First priorities like reshoring manufacturing, trade enforcement, and border security into model legislation. Each proposal comes with bill text, a plain-language summary, and the data behind it.',
+  },
+  {
+    name: 'Bill',
+    text: 'We bring that bill text to members of Congress and state legislators ready to sponsor it. States often move faster than Washington, and a law that works in one state becomes the model for others.',
+  },
+  {
+    name: 'Law',
+    text: 'We organize voters in the districts that decide the vote: calls to offices, testimony at hearings, and turnout in primaries. Then the America First Index shows exactly who voted for it and who didn’t.',
+  },
 ];
 
 function Process() {
   const ref = useRef(null);
+  const [active, setActive] = useState(-1);
+  const [seen, setSeen] = useState(-1);
+
   useEffect(() => {
-    const items = ref.current?.querySelectorAll('.step') ?? [];
-    if (!('IntersectionObserver' in window)) {
-      items.forEach((el) => el.classList.add('in'));
-      return;
+    let frame = 0;
+    function update() {
+      frame = 0;
+      const items = ref.current?.querySelectorAll('.step');
+      if (!items) return;
+      const vh = window.innerHeight;
+      let hit = -1;
+      items.forEach((el, i) => {
+        const r = el.getBoundingClientRect();
+        if (r.top < vh * 0.6 && r.bottom > vh * 0.4) hit = i;
+      });
+      setActive((cur) => {
+        if (hit !== -1) return hit;
+        // Between boxes: keep the last one lit until it leaves the screen.
+        if (cur === -1) return -1;
+        const r = items[cur].getBoundingClientRect();
+        return r.bottom < 0 || r.top > vh ? -1 : cur;
+      });
+      if (hit !== -1) setSeen((s) => Math.max(s, hit));
     }
-    const obs = new IntersectionObserver(
-      (entries) => entries.forEach((e) => {
-        if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
-      }),
-      { threshold: 0.4, rootMargin: '0px 0px -10% 0px' }
-    );
-    items.forEach((el) => obs.observe(el));
-    return () => obs.disconnect();
+    function onScroll() { if (!frame) frame = requestAnimationFrame(update); }
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      cancelAnimationFrame(frame);
+    };
   }, []);
 
   return (
     <ol className="process" ref={ref}>
       {STEPS.map((s, i) => (
-        <li key={s.name} className="step">
+        <li
+          key={s.name}
+          className={`step${i <= seen ? ' in' : ''}${i === active ? ' lit' : ''}`}
+        >
           <span className="step-n">{String(i + 1).padStart(2, '0')}</span>
           <h3>{s.name}</h3>
           <p>{s.text}</p>
