@@ -6,14 +6,17 @@ import './Home.css';
 const STEPS = [
   {
     name: 'Proposal',
+    link: { label: 'Check out our policies here', href: '#' }, // TODO: policies URL
     text: 'We collaborate with industry experts, economists, and legal talent to draft America First policy on immigration, crime, trade, manufacturing, and housing.',
   },
   {
     name: 'Bill',
+    link: { label: 'Check out our active bills here', href: '#' }, // TODO: bills URL
     text: 'We partner with elected officials to bring those America First bills to Congress and State Legislatures across the country, and provide expert evidence and legal policy recommendations to guide legislation through committees to the floor.',
   },
   {
-    name: 'Law',
+    name: 'Action',
+    link: { label: 'Check out our campaigns here', href: '#' }, // TODO: campaigns URL
     text: 'We organize voters in the competitive districts that decide the vote: hosting events, making calls, knocking doors, testifying at hearings, producing content, and getting America First candidates and legislation across the finish line.',
   },
 ];
@@ -65,6 +68,7 @@ function Process() {
           <span className="step-n">{String(i + 1).padStart(2, '0')}</span>
           <h3>{s.name}</h3>
           <p>{s.text}</p>
+          <a className="step-link" href={s.link.href}>{s.link.label} &rarr;</a>
         </li>
       ))}
     </ol>
