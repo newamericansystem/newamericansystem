@@ -6,15 +6,15 @@ import './Home.css';
 const STEPS = [
   {
     name: 'Proposal',
-    text: 'We work with industry experts, economists, and legal drafters to turn America First priorities like reshoring manufacturing, trade enforcement, and border security into model legislation. Each proposal comes with bill text, a plain-language summary, and the data behind it.',
+    text: 'We collaborate with industry experts, economists, and legal talent to draft America First policy on immigration, crime, trade, manufacturing, and housing.',
   },
   {
     name: 'Bill',
-    text: 'We bring that bill text to members of Congress and state legislators ready to sponsor it. States often move faster than Washington, and a law that works in one state becomes the model for others.',
+    text: 'We partner with elected officials to bring those America First bills to Congress and State Legislatures across the country, and provide expert evidence and legal policy recommendations to guide legislation through committees to the floor.',
   },
   {
     name: 'Law',
-    text: 'We organize voters in the districts that decide the vote: calls to offices, testimony at hearings, and turnout in primaries. Then the America First Index shows exactly who voted for it and who didn’t.',
+    text: 'We organize voters in the competitive districts that decide the vote: hosting events, making calls, knocking doors, testifying at hearings, producing content, and getting America First candidates and legislation across the finish line.',
   },
 ];
 
