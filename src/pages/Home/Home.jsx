@@ -103,7 +103,7 @@ export default function Home() {
       <section className="hero">
         <h2>Our Future Is Worth <em>Fighting For</em></h2>
         <p>
-          We&rsquo;re not a think tank. We&rsquo;re a <em>do-tank</em>, and we
+          We&rsquo;re not a think tank, we&rsquo;re a <strong><em>do-tank</em></strong>, and we
           are building the coalition to save America.
         </p>
         <a href="#join" className="btn btn-gold">Join Us</a>
