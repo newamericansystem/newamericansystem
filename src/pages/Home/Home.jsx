@@ -25,6 +25,8 @@ function Process() {
   const ref = useRef(null);
   const [active, setActive] = useState(-1);
   const [seen, setSeen] = useState(-1);
+  const [hover, setHover] = useState(-1);
+  const lit = hover !== -1 ? hover : active;
 
   useEffect(() => {
     let frame = 0;
@@ -36,15 +38,9 @@ function Process() {
       let hit = -1;
       items.forEach((el, i) => {
         const r = el.getBoundingClientRect();
-        if (r.top < vh * 0.6 && r.bottom > vh * 0.4) hit = i;
+        if (r.top < vh * 0.55 && r.bottom > vh * 0.45) hit = i;
       });
-      setActive((cur) => {
-        if (hit !== -1) return hit;
-        // Between boxes: keep the last one lit until it leaves the screen.
-        if (cur === -1) return -1;
-        const r = items[cur].getBoundingClientRect();
-        return r.bottom < 0 || r.top > vh ? -1 : cur;
-      });
+      setActive(hit);
       if (hit !== -1) setSeen((s) => Math.max(s, hit));
     }
     function onScroll() { if (!frame) frame = requestAnimationFrame(update); }
@@ -63,7 +59,9 @@ function Process() {
       {STEPS.map((s, i) => (
         <li
           key={s.name}
-          className={`step${i <= seen ? ' in' : ''}${i === active ? ' lit' : ''}`}
+          className={`step${i <= seen ? ' in' : ''}${i === lit ? ' lit' : ''}`}
+          onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(i)}
+          onPointerLeave={() => setHover(-1)}
         >
           <span className="step-n">{String(i + 1).padStart(2, '0')}</span>
           <h3>{s.name}</h3>
@@ -103,8 +101,8 @@ export default function Home() {
       <section className="hero">
         <h2>Our Future Is Worth <em>Fighting For</em></h2>
         <p>
-          We&rsquo;re not a think tank, we&rsquo;re a <strong><em>do-tank</em></strong>, and we
-          are building the coalition to save America.
+          We&rsquo;re not a think tank, we&rsquo;re a <strong><em>do-tank</em></strong>, building
+          the coalition to save America.
         </p>
         <a href="#join" className="btn btn-gold">Join Us</a>
       </section>
