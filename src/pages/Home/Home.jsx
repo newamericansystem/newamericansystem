@@ -42,23 +42,23 @@ export default function Home() {
           <p className="sec-lbl">Mission</p>
           <h2 className="sec-h">
             Most America First policies die in the drafting room.{' '}
-            <span className="hl">We&rsquo;re here to make them law.</span>
+            <span className="hl">We make them law.</span>
           </h2>
           <ol className="process">
             <li>
               <span className="process-n">1</span>
               <h3>Policy Proposal</h3>
-              <p>We work with industry experts to draft realistic policy.</p>
+              <p>Drafted with industry experts.</p>
             </li>
             <li>
               <span className="process-n">2</span>
               <h3>Bill</h3>
-              <p>We bring it to members of Congress to introduce as legislation.</p>
+              <p>Introduced by allies in Congress.</p>
             </li>
             <li>
               <span className="process-n">3</span>
               <h3>Law</h3>
-              <p>We organize voters in their districts to push it to a vote.</p>
+              <p>Passed with pressure from voters.</p>
             </li>
           </ol>
           <Link to="/mission" className="text-link">How we work &rarr;</Link>
