@@ -4,12 +4,12 @@ import './Home.css';
 
 const STEPS = [
   {
-    name: 'Proposal',
+    name: 'Policy',
     link: { label: 'Read our policies', href: '#' }, // TODO: policies URL
     text: 'We collaborate with industry experts, economists, and legal talent to draft America First policy on immigration, crime, trade, manufacturing, and housing.',
   },
   {
-    name: 'Bill',
+    name: 'Legislation',
     link: { label: 'Track active bills', href: '#' }, // TODO: bills URL
     text: 'We partner with elected officials to bring those America First bills to Congress and State Legislatures across the country, and provide expert evidence and legal policy recommendations to guide legislation through committees to the floor.',
   },
